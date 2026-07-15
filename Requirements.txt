@@ -1,0 +1,6 @@
+this is chat application
+
+feature
+type option
+colors
+vibrant
